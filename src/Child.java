@@ -17,5 +17,8 @@ class Child extends Father {
         System.out.println("School Level: " + schoolLevel);
         System.out.println("Expected Annual Allowance: " + computeValue(100)); // monthly allowance
         System.out.println("----------------------------------");
+        System.out.println("The project has done.");
     }
+
+
 }
